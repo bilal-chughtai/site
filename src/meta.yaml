@@ -180,6 +180,7 @@
   math: false
   tags: ["running", "sport"]
   pinned: true
+  draft: true
   disable_sidebar: true
   wider: true
 
@@ -336,6 +337,7 @@
   math: false
   tags: ["personal"]
   pinned: true
+  draft: true
   wider: true
   disable_sidebar: true
   hide_word_count: true
