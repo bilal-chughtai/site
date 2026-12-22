@@ -9,6 +9,7 @@ from dataclasses import dataclass
 from datetime import datetime
 from pathlib import Path
 from typing import Optional, Union
+from urllib.parse import urlsplit, urlunsplit
 
 import requests
 
@@ -22,6 +23,30 @@ _READING_ONLINE_SECTION_RE = re.compile(
     re.DOTALL,
 )
 _UL_TOKEN_RE = re.compile(r"<!--.*?-->|<li>.*?</li>", re.DOTALL)
+
+
+# Personal / tracking query params that newsletter emails add to links. Never publish these.
+_PRIVATE_PARAMS = {
+    "token", "email", "uni_id", "isFreemail", "triedRedirect", "publication_id", "post_id",
+    "hide_intro_popup",
+}
+_MAILCHIMP_HOSTS = ("mailchi.mp", "campaign-archive.com")
+
+
+def clean_link(link: str) -> str:
+    """Drop personal and tracking query params, leaving the rest of the URL untouched."""
+    parts = urlsplit(link)
+    if not parts.query:
+        return link
+    pairs = parts.query.split("&")
+    names = {p.split("=", 1)[0] for p in pairs}
+    drop = {n for n in names if n in _PRIVATE_PARAMS or n.startswith("utm_")}
+    if drop:  # ambiguous names, only dropped alongside known tracking params
+        drop |= names & {"r", "source"}
+    if (parts.hostname or "").endswith(_MAILCHIMP_HOSTS):
+        drop.add("e")  # subscriber id
+    query = "&".join(p for p in pairs if p.split("=", 1)[0] not in drop)
+    return urlunsplit(parts._replace(query=query))
 
 
 def _href_key_for_raindrop_link(link: str) -> str:
@@ -503,6 +528,8 @@ if __name__ == "__main__":
         print(f"Warning: fix_lw_comments failed: {e}")
     collection_id = get_read_collection_id(token)
     raindrops = fetch_all_raindrops(token, collection_id)
+    for rd in raindrops:
+        rd["link"] = clean_link(rd.get("link", "#"))
     print(f"Fetched {len(raindrops)} raindrops")
 
     output_path = src / "reading.md"
