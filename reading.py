@@ -496,6 +496,11 @@ if __name__ == "__main__":
     token = os.getenv("RAINDROP_ACCESS_TOKEN")
     if not token:
         raise SystemExit("RAINDROP_ACCESS_TOKEN not set in .env")
+    try:  # retitle LW/EAF quick-take & comment bookmarks before reading them
+        from fix_lw_comments import main as fix_lw_comments
+        fix_lw_comments(dry_run=False)
+    except Exception as e:
+        print(f"Warning: fix_lw_comments failed: {e}")
     collection_id = get_read_collection_id(token)
     raindrops = fetch_all_raindrops(token, collection_id)
     print(f"Fetched {len(raindrops)} raindrops")
