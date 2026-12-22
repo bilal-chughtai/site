@@ -414,3 +414,11 @@
   description: "Why I resigned, and why I think AI risk is the most important problem facing humanity this century."
   math: false
   tags: ["ai", "careers"]
+
+- label: hevy
+  title: "I like the Hevy app"
+  date: 2026-12-22
+  description: "Why I now log my lifting in Hevy rather than a spreadsheet."
+  math: false
+  tags: ["health"]
+  disable_sidebar: true

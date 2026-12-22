@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    
+    <meta name="description" content="Why I now log my lifting in Hevy rather than a spreadsheet.">
+    
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicons/favicon-16x16.png">
+
+    <title>I like the Hevy app - Bilal Chughtai</title>
+    
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NN7RTLBRKY"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'G-NN7RTLBRKY');
+</script>
+
+<body class="layout-no-sidebar">
+    
+<header>
+    <nav>
+        <div class="site-name heading-font">Bilal Chughtai &mdash; <a href="../">home
+                page</a>
+        </div>
+    </nav>
+</header>
+
+    <div class="container">
+        <div class="column left">
+            <div class="sticky-div">
+                
+
+
+            </div>
+        </div>
+        <div class="column main">
+            <div class="collapsed-sidebar">
+                
+            </div>
+            <div class="content">
+                
+<article>
+    
+    <h2 class="post-title">I like the Hevy app</h2>
+    <div class="post-meta">
+        
+        <p>
+            <time datetime="2026-12-22">22nd December 2026</time>
+            &middot; 517
+                words &middot; 3 minute read </p>
+                <!-- <p class="post-summary"> <strong>Summary</strong>: Why I now log my lifting in Hevy rather than a spreadsheet.</p> -->
+    </div>
+
+    
+
+    <div class="post-content">
+        <p>Back when I was a powerlifter, I used to log all my lifting in google sheets that looked a bit like this.</p>
+<p><img alt="A powerlifting block in google sheets" src="assets/spreadsheet.png"/></p>
+<p>I now log all my lifting in the <a href="https://www.hevyapp.com/">Hevy</a> app, which looks a bit like this.</p>
+<p><img alt="Logging bicep curls in Hevy" src="assets/hevy.png" width="350"/></p>
+<p><br/></p>
+<p><strong>Given how I currently train, I'm more into using Hevy than a google sheet</strong>. I'm currently mostly training for hypertrophy. I never tried using an app like Hevy when I was a powerlifter, but my guess is I would have preferred my spreadsheets.</p>
+<p><br/></p>
+<p>On spreadsheets.</p>
+<ul>
+<li>A spreadsheet is a nice UI for planning non constant workouts ahead of time. As a powerlifter, I would plan out a block of 6-8 weeks worth of training in one go. I would know what primary lifts (squat / bench / deadlift + sets / weights) I would hit in each workout 8 weeks out. This programming would change week to week in some precise way.</li>
+<li>A spreadsheet is not a nice UI for in real time tracking. Spreadsheets are generally pretty fiddly to interact with on a mobile device, making things like looking up what you did last week, or logging what you did this week tricky. </li>
+<li>Spreadsheets make sharing programs simple. Many of my earlier lifting spreadsheets are forks of <a href="https://liftvault.com/programs/powerlifting/">programs other people had made</a>.</li>
+</ul>
+<p><br/></p>
+<p>On Hevy.</p>
+<ul>
+<li>I would guess it's possible but pretty fiddly to plan out precise but non constant workouts (along with rep schemes and weights) on precise dates ahead of time in Hevy, making it probably suboptimal for powerlifters.</li>
+<li>Hevy on the other hand is a fantastic UI for in real time tracking. Here are some features I especially like:<ul>
+<li>Hevy will show you, in greyed out text, what weight and reps you used for your corresponding set of a given exercise in your previous session. This makes progressively overloading (i.e. adding a bit of additional load each week) extremely simple. My lifting nowadays comprises of running the same upper/lower day on repeat with the same set scheme while progressively overloading reps/weight.</li>
+<li>Hevy has a handy rest timer. After logging a set as complete, it can automatically start a timer of a given duration, which will ping a notification through my headphones upon completion. This in practice significantly reduces the amount of time I waste procrastinating on my phone or yapping between sets. It's much lower friction than setting my own timer.</li>
+</ul>
+</li>
+</ul>
+<p><br/></p>
+<p>Some other notes:</p>
+<ul>
+<li>I didn't do a very principled exploration over apps. I use Hevy mostly because it was as far as I can tell most popular. It's plausible something like <a href="https://www.strong.app/">Strong</a> or <a href="https://macrofactor.com/workouts/">Macrofactor</a> is actually better.</li>
+<li>I'm into the fact that Hevy has nice data exports and an <a href="https://developers.hevy.com/docs">API</a>. I haven't yet made substantial use of the API, but I imagine I will at some point. In general apps having an accessible API is now a prerequisite for me using them. As AI gets progressively better, I want to be able to access and analyse my data.</li>
+</ul>
+    </div>
+    
+<div class="footer">
+        
+        
+        
+    </div>
+</article>
+
+            </div>
+        </div>
+        <!--<div class="column right">
+            <div class="sticky-div">
+                
+            </div>
+        </div>-->
+    </div>
+    <footer></footer>
+
+    <!-- Footnote tooltip script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Create a single tooltip element
+            const tooltip = document.createElement('div');
+            tooltip.className = 'footnote-tooltip';
+            document.body.appendChild(tooltip);
+            let hideTimer;
+
+            function positionTooltip(ref) {
+                const rect = ref.getBoundingClientRect();
+                const scrollX = window.scrollX || window.pageXOffset;
+                const scrollY = window.scrollY || window.pageYOffset;
+                // Initial placement below the reference
+                let top = scrollY + rect.bottom + 8;
+                let left = scrollX + rect.left;
+                tooltip.style.top = top + 'px';
+                tooltip.style.left = left + 'px';
+                // Adjust if it overflows the right edge
+                const tt = tooltip.getBoundingClientRect();
+                const viewportWidth = document.documentElement.clientWidth;
+                if (tt.right > viewportWidth - 8) {
+                    const overflow = tt.right - (viewportWidth - 8);
+                    tooltip.style.left = (left - overflow) + 'px';
+                }
+                // Adjust if it overflows the left edge
+                if (tt.left < 8) {
+                    tooltip.style.left = (scrollX + 8) + 'px';
+                }
+            }
+
+            function showTooltip(ref) {
+                clearTimeout(hideTimer);
+                tooltip.innerHTML = ref.getAttribute('data-footnote');
+                tooltip.style.display = 'block';
+                positionTooltip(ref);
+            }
+
+            function hideTooltip() {
+                hideTimer = setTimeout(() => {
+                    tooltip.style.display = 'none';
+                }, 300); // 300ms delay before hiding
+            }
+
+            // Attach events to each footnote reference
+            document.querySelectorAll('a.footnote-ref').forEach(function (ref) {
+                ref.addEventListener('mouseenter', () => showTooltip(ref));
+                ref.addEventListener('mouseleave', hideTooltip);
+            });
+
+            // Keep tooltip open when hovering over it
+            tooltip.addEventListener('mouseenter', () => clearTimeout(hideTimer));
+            tooltip.addEventListener('mouseleave', hideTooltip);
+        });
+    </script>
+</body>
+
+</html>
