@@ -422,3 +422,11 @@
   math: false
   tags: ["health"]
   disable_sidebar: true
+
+- label: optimization-reminders
+  title: "Occasional optimization reminders"
+  date: 2026-12-23
+  description: "The best optimizations are easy to forget."
+  math: false
+  tags: ["productivity"]
+  disable_sidebar: true
