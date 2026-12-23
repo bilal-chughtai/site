@@ -1,4 +1,4 @@
-_Last updated: 7th November 2026_
+_Last updated: 23rd December 2026_
 
 # Every Day Carry
 
@@ -89,6 +89,8 @@ _Last updated: 7th November 2026_
 **[Google Nest Mini](https://store.google.com/gb/config/google_nest_mini?hl=en-GB&selections=eyJwcm9kdWN0RmFtaWx5IjoiWjI5dloyeGxYMjVsYzNSZmJXbHVhUT09In0%3D)**. A cheapish way to start voice controlling your home. Also a decent speaker.
 
 **Hooks**. Things should have places. This reduces clutter and saves you time when finding things. Having that place be on your wall is an efficient use of space. I use [these](https://amzn.eu/d/8c4wyXn) and [this](https://www.amazon.co.uk/dp/B07W6SVDK7?th=1) but the exact brand is not important.
+
+**[John Lewis Egyptian Cotton Towels](https://www.johnlewis.com/john-lewis-egyptian-cotton-towels/midnight/p4851977)**. Really nice towels.
 
 **[BEAST Bin Bags](https://www.amazon.co.uk/dp/B0H3LMRQPR?th=1)**. Strong bin bags.
 
